@@ -14,7 +14,7 @@
 <sub>**📊 GitHub Overview**</sub>
 
 <div align="center">
-  <img width="70%" src="./profile/streak.svg?v=202701011028" alt="GitHub streak stats" />
+  <img width="70%" src="./profile/streak.svg?v=202701020944" alt="GitHub streak stats" />
 </div>
 
 ---
